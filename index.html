@@ -11,9 +11,9 @@
 <meta property="og:url" content="https://marcoturc2-arch.github.io/marcoturconicfa/">
 <meta property="og:locale" content="it_IT">
 <title>Marco Turconi | Consulente finanziario autonomo · IoInvesto SCF</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="preload" href="fonts/sora-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Sora';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/sora-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Sora';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/sora-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Sora';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/sora-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Sora';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/sora-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}</style>
 <style>
 /* Layout: cinque scene su fondo navy IoInvesto. 1) vortice 3D di monete, 2) storico 2021-2025 di 100.000 €, 3) torre del potere d'acquisto sul conto, 4) torre dei costi bancari, 5) PAC trascinabile. Tema scuro unico per scelta; brand IoInvesto: navy, blu, arancio, Sora e Inter. */
 :root{
@@ -389,7 +389,7 @@ body{background:#071d29}
   <div class="eyebrow"><span class="eyebrow-line"></span> CONSULENZA FINANZIARIA INDIPENDENTE</div>
   <h1>Sai quanto ti costano <span class="g">i tuoi investimenti?</span></h1>
   <p class="lead">Fondi, polizze o risparmi sul conto: prima di scegliere cosa fare, è importante capire come sono gestiti. Con un'<strong>analisi gratuita del portafoglio</strong> esaminiamo costi, rischi e composizione in modo chiaro.</p>
-  <div class="hero-cta-row"><a class="cta" href="https://calendar.app.google/w48d1geyJcaJM8iu8" target="_blank" rel="noopener noreferrer">Prenota un incontro gratuito <span aria-hidden="true">↗</span></a><a class="secondary-cta" href="#richiedi">Preferisci essere ricontattato? <span aria-hidden="true">↓</span></a></div>
+  <div class="hero-cta-row"><a class="cta" href="https://calendar.app.google/w48d1geyJcaJM8iu8" target="_blank" rel="noopener noreferrer">Prenota un incontro gratuito <span aria-hidden="true">↗</span></a></div>
   <div class="hero-trust"><span><i aria-hidden="true"></i> Senza impegno</span><span><i aria-hidden="true"></i> Nessun trasferimento di denaro</span><span><i aria-hidden="true"></i> Con IoInvesto SCF</span></div>
 </div>
 <div class="hero-scene" aria-hidden="true">
@@ -436,11 +436,11 @@ body{background:#071d29}
   <div class="card panel rv">
     <div class="phead">
       <div><div class="hero-num pos" id="bt"></div><p id="btS"></p></div>
-      <div class="legend"><span><i style="background:var(--green-l)"></i>Portafoglio bilanciato</span><span><i style="background:var(--red-l)"></i>Stesso portafoglio, con costi bancari al 2,8%</span><span><i class="dash"></i>Sul conto corrente</span></div>
+      <div class="legend"><span><i style="background:var(--green-l)"></i>Portafoglio bilanciato con consulenza (costi 0,95%)</span><span><i style="background:var(--red-l)"></i>Stesso portafoglio, con costi bancari al 2,5%</span><span><i class="dash"></i>Sul conto corrente</span></div>
     </div>
     <div class="chart"><canvas id="c1" role="img" aria-label="Valore di 100.000 € da gennaio 2021 a dicembre 2025: portafoglio bilanciato, stesso portafoglio con costi bancari e conto corrente. I valori finali sono nei riquadri sotto."></canvas><div class="tip" id="tip1" hidden></div></div>
-    <div class="stats"><div><b id="b1"></b><span>portafoglio bilanciato, senza costi di prodotto</span></div><div><b id="b2"></b><span>stesso portafoglio con costi bancari del 2,8% l'anno</span></div><div><b id="b3"></b><span>gli stessi soldi lasciati sul conto corrente</span></div></div>
-    <p class="small">Rendimenti annui in euro 2021-2025 di Vanguard LifeStrategy 60% Equity UCITS ETF (Acc), 60% azioni e 40% obbligazioni, usato come esempio di portafoglio bilanciato e non come raccomandazione. I rendimenti passati non sono indicativi di quelli futuri. Non considera tasse.</p>
+    <div class="stats"><div><b id="b1"></b><span>portafoglio bilanciato con consulenza, al netto dei costi dello 0,95% l'anno</span></div><div><b id="b2"></b><span>stesso portafoglio con costi bancari del 2,5% l'anno</span></div><div><b id="b3"></b><span>gli stessi soldi lasciati sul conto corrente</span></div></div>
+    <p class="small">Rendimenti annui in euro 2021-2025 di un portafoglio bilanciato 60% azioni e 40% obbligazioni, usato come esempio e non come raccomandazione. Il portafoglio con consulenza include costi degli strumenti dello 0,2% l'anno e una parcella media indicativa dello 0,75% l'anno, come indicato su <a href="https://www.ioinvesto.net/costi/" target="_blank" rel="noopener">ioinvesto.net/costi</a>; per i prodotti bancari si ipotizza un costo del 2,5% l'anno. I rendimenti passati non sono indicativi di quelli futuri. Non considera tasse.</p>
   </div>
 </div></section>
 
@@ -465,7 +465,7 @@ body{background:#071d29}
   <div class="sh rv"><div class="eyebrow">E con il consulente della banca?</div><h2>Quanti soldi ti costano <span class="g">i prodotti della banca?</span></h2></div>
   <div class="card loss rv">
     <div class="left">
-      <div class="chips"><span>Costi annui del prodotto: <b style="color:#fff">2,8%</b></span></div>
+      <div class="chips"><span>Costi annui del prodotto: <b style="color:#fff">2,5%</b></span></div>
       <div class="big"><div><b id="l1"></b><span>di costi il primo anno</span></div><div><b id="lN"></b><span>tra costi e rendimento perso in 20 anni</span></div></div>
       <p id="why"></p>
 </div>
@@ -474,7 +474,7 @@ body{background:#071d29}
       <div class="scrub"><input id="ly-perdita" type="range" min="0" max="20" step="1" value="20" aria-label="Anni"><output class="yr" id="lyO-perdita"></output></div>
     </div>
   </div>
-  <p class="small rv" style="margin-top:14px">Esempio ipotetico: mercato al 7% lordo l'anno costante, costi annui del 2,8%, valore medio indicativo per le polizze pubblicato da IoInvesto SCF. Il tuo dato vero è nel rendiconto costi e oneri. Non considera tasse.</p>
+  <p class="small rv" style="margin-top:14px">Esempio ipotetico: mercato al 5% lordo l'anno costante, costi annui del 2,5%, valore medio indicativo per i prodotti bancari pubblicato da IoInvesto SCF. Il tuo dato vero è nel rendiconto costi e oneri. Non considera tasse.</p>
 </div></section>
 
 <section class="scene" id="pac"><div class="wrap">
@@ -483,9 +483,9 @@ body{background:#071d29}
     <div class="horiz" id="horiz"></div>
     <div class="phead"><div><div class="hero-num" id="pv"></div><p id="pvS"></p></div>
       <div class="legend"><span><i style="background:var(--blue)"></i>Capitale iniziale</span><span><i style="background:var(--blue-l)"></i>I tuoi 500 € al mese</span><span><i style="background:var(--green-l)"></i>Rendimento</span><span><i class="dash"></i>Stessi soldi sul conto</span></div></div>
-    <div class="chart"><canvas id="c2" role="img" aria-label="Crescita di 100.000 € più 500 € al mese con rendimento ipotetico del 7% annuo, confrontata con gli stessi versamenti sul conto. I valori per orizzonte sono nei riquadri sopra."></canvas><div class="tip" id="tip2" hidden></div></div>
+    <div class="chart"><canvas id="c2" role="img" aria-label="Crescita di 100.000 € più 500 € al mese con rendimento ipotetico del 5% annuo, confrontata con gli stessi versamenti sul conto. I valori per orizzonte sono nei riquadri sopra."></canvas><div class="tip" id="tip2" hidden></div></div>
     <div class="hintdrag">⇆ Trascina il traguardo o passa sul grafico per vedere ogni anno.</div>
-    <p class="small">Esempio ipotetico con rendimento costante del 7% annuo, composto mensilmente. Non è una previsione né una promessa: i mercati salgono e scendono e il capitale può perdersi. Non considera costi, tasse e inflazione.</p>
+    <p class="small">Esempio ipotetico con rendimento costante del 5% annuo, composto mensilmente. Non è una previsione né una promessa: i mercati salgono e scendono e il capitale può perdersi. Non considera costi, tasse e inflazione.</p>
   </div>
 </div></section>
 
@@ -540,10 +540,10 @@ body{background:#071d29}
 <footer><div class="wrap">
   Marco Turconi · Consulente finanziario autonomo in collaborazione con IoInvesto SCF
   <details><summary>Note legali e fonti</summary>
-    <p>Marco Turconi, consulente finanziario autonomo, Albo OCF n. 639112. P.IVA IT13489000961. Email: marcoturconi@cfa.ioinvesto.net.</p>
+    <p>Marco Turconi, consulente finanziario autonomo, Albo OCF n. 639112. P.IVA IT13489000961. Codice fiscale @@CF@@. Domicilio professionale: @@INDIRIZZO@@. Email: marcoturconi@cfa.ioinvesto.net.</p>
     <p>La consulenza in materia di investimenti (analisi e composizione del portafoglio, pianificazione e allocazione, strategie di investimento) è prestata per conto di <a href="https://ioinvesto.net/" target="_blank" rel="noopener">IoInvesto SCF S.r.l.</a>, Via Guido Galimberti 8/A, Bergamo, P.IVA 04462930167, con cui il consulente ha un accordo di collaborazione esclusivo.</p>
     <p>Disclaimer. In un'ottica di massima trasparenza nei confronti di tutti i visitatori del seguente sito web (di seguito gli "Interessati"), con la presente nota legale Marco Turconi (il "Consulente Finanziario") precisa che, in ragione degli specifici accordi contrattuali intercorrenti tra il Consulente Finanziario e IoInvesto SCF S.r.l., sarà quest'ultima a offrire il servizio di consulenza in materia di investimenti avente ad oggetto valori mobiliari e quote di organismi di investimento collettivo del risparmio, senza detenzione di fondi e titoli appartenenti ai clienti. Il Consulente Finanziario resta a disposizione dell'Interessato per ogni eventuale ulteriore chiarimento in merito a quanto sopra, al seguente indirizzo e-mail marcoturconi@cfa.ioinvesto.net.</p>
-    <p><a href="privacy.html">Informativa privacy e servizi esterni</a>. Esempi ipotetici a scopo informativo, non raccomandazioni personalizzate. Inflazione: ipotesi del 2,5% l'anno. Storico bilanciato: <a href="https://extraetf.com/it/etf-profile/IE00BMVB5P51" target="_blank" rel="noopener">extraETF</a>. Costi medi dei prodotti e dati IoInvesto: <a href="https://www.ioinvesto.net/costi/" target="_blank" rel="noopener">ioinvesto.net</a>. Dati all'8 novembre 2026.</p>
+    <p><a href="privacy.html">Informativa privacy e servizi esterni</a>. Esempi ipotetici a scopo informativo, non raccomandazioni personalizzate. Inflazione: ipotesi del 2,5% l'anno. Storico: rendimenti annui 2021-2025 di un portafoglio bilanciato 60% azioni e 40% obbligazioni. Costi medi dei prodotti e dati IoInvesto: <a href="https://www.ioinvesto.net/costi/" target="_blank" rel="noopener">ioinvesto.net</a>. Dati all'8 novembre 2026.</p>
   </details>
 </div></footer>
 
@@ -560,7 +560,7 @@ function count(el,to,fmt,ms=900){if(RM){el.textContent=fmt(to);el._v=to;return;}
 /* Hero sostituito da visual vettoriale; nessuna moneta colorata o effetto 3D invasivo. */
 
 /*MODEL-START*/
-const INFL=2.5,MKT=7,HIST=[14.34,-13.86,12.48,14.72,6.36];
+const INFL=2.5,MKT=5,HIST=[14.34,-13.86,12.48,14.72,6.36];
 function lossModel(cost,years){
   const rm=Math.pow(1+MKT/100,1/12)-1;let f=1e5,b=1e5;
   for(let m=0;m<years*12;m++){f*=1+rm;b=b*(1+rm)-b*cost/1200;}
@@ -597,13 +597,13 @@ function tower(id,cfg){
 }
 tower('banca',{keepLabel:"Potere d'acquisto",lostLabel:'Perso per inflazione',lostText:'#c3cde0',lostTop:'url(#ig)',lostSide:'url(#is)',
   at:y=>{const l=contoLoss(y);return{share:l/1e5,keep:1e5-l,lost:l};}});
-const COST=2.8;
+const COST=2.5;
 tower('perdita',{keepLabel:'Ti resta',lostLabel:'Costi',lostText:'#f7a3a6',lostTop:'url(#rg)',lostSide:'url(#rs)',
   at:y=>{const m=lossModel(COST,y);return{share:m.costs/m.f,keep:m.b,lost:m.costs};}});
 count($('a1'),contoLoss(1),v=>'-'+eur(v));count($('aN'),contoLoss(20),v=>'-'+eur(v));
 const m1=lossModel(COST,1),mN=lossModel(COST,20);
 count($('l1'),m1.costs,v=>'-'+eur(v));count($('lN'),mN.costs,v=>'-'+eur(v));
-$('why').textContent=`Con lo stesso mercato al 7%, senza costi tra 20 anni avresti ${eur(mN.f)}. Con costi del 2,8% l'anno ne hai ${eur(mN.b)}: la differenza è di ${eur(mN.costs)}.`;
+$('why').textContent=`Con lo stesso mercato al 5%, senza costi tra 20 anni avresti ${eur(mN.f)}. Con costi del 2,5% l'anno ne hai ${eur(mN.b)}: la differenza è di ${eur(mN.costs)}.`;
 const t0=Date.now();setInterval(()=>{const ps=contoLoss(1)/31536000;$('tick').textContent='-'+((Date.now()-t0)/1000*ps).toLocaleString('it-IT',{minimumFractionDigits:4,maximumFractionDigits:4})+' €';},100);
 
 /* ---------- utilità grafici ---------- */
@@ -615,9 +615,9 @@ function tipAt(tip,box,x,html){tip.innerHTML=html;tip.hidden=false;const w=tip.o
 
 /* ---------- 3. storico 2021-2025 ---------- */
 (function(){
-  const A=backtest(0),B=backtest(2.8),o=setup($('c1')),PAD={l:72,r:20,t:24,b:34};let prog=1,hov=null;
+  const A=backtest(0.95),B=backtest(2.5),o=setup($('c1')),PAD={l:72,r:20,t:24,b:34};let prog=1,hov=null;
   const ymin=70000,ymax=150000,X=i=>PAD.l+(o.W-PAD.l-PAD.r)*i/60,Y=v=>PAD.t+(o.H-PAD.t-PAD.b)*(1-(v-ymin)/(ymax-ymin));
-  count($('bt'),A[60],eur);$('btS').textContent=`a fine 2025, con un portafoglio bilanciato. Sul conto avresti ancora 100.000 €.`;
+  count($('bt'),A[60],eur);$('btS').textContent=`a fine 2025, con un portafoglio bilanciato con consulenza, dopo costi dello 0,95% l'anno. Sul conto avresti ancora 100.000 €.`;
   $('b1').textContent=eur(A[60]);$('b2').textContent=eur(B[60]);$('b3').textContent=eur(1e5);
   function draw(){const{cx,W,H,dpr}=o;cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
     cx.font='12px Inter, Arial';cx.fillStyle='#98a9c8';cx.textAlign='right';
